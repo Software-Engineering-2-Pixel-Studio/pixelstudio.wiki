@@ -1,5 +1,5 @@
-# Contributing to the github repo
-## Making Changes
+## Contributing to the github repo
+### Making Changes
 clone the repository
 ```sh
 $ git clone https://github.com/Software-Engineering-2-Pixel-Studio/pixelstudio
@@ -20,7 +20,7 @@ git add .
 git commit -m "proper commit message(it must be proper name!!! eg. fixed linking issue)"
 git push -u origin main
 ```
-Submitting Changes
+### Submitting Changes
 Now that you've written a great new feature, the next step is to commit those changes, and push them to the GitHub repository. Afterwards, you will make a pull request for us to review and merge.
 Stage your files:
 ```sh
