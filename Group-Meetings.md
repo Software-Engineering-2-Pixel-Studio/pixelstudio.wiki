@@ -1,4 +1,4 @@
-# Group Meeting
+
 ## 1st Meeting
 - Date and time: **Jan. 30 2021 11am - 1pm (2 hours)** 
 - Where: **Discord Pixel Studio Team Server**
