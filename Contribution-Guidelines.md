@@ -1,4 +1,4 @@
-## Contributing to the github repo
+## Contributing to Pixel Studio github repo
 
 ### Before you start
 clone the repository
