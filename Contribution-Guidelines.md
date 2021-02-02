@@ -18,7 +18,7 @@ Now feel free to make changes.
 ```sh
 git add .
 git commit -m "proper commit message(it must be proper name!!! eg. fixed linking issue)"
-git push -u origin main
+git push -u origin YOUR-BRANCH-NAME
 ```
 ### Submitting Changes
 Now that you've written a great new feature, the next step is to commit those changes, and push them to the GitHub repository. Afterwards, you will make a pull request for us to review and merge.
