@@ -1,4 +1,4 @@
-## 1st Meeting with TA (Sprint 1)
+## 2st Meeting with TA (Sprint 1)
 - Date and time: **Feb. 4 2021 12:30pm - 1:00pm (30 minutes)** 
 - Where: **Webex**
 - Participants
