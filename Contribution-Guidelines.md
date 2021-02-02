@@ -1,5 +1,6 @@
 ## Contributing to the github repo
-### Making Changes
+
+### Before you start
 clone the repository
 ```sh
 $ git clone https://github.com/Software-Engineering-2-Pixel-Studio/pixelstudio
@@ -8,6 +9,16 @@ then change directory to it with this command:
 ```sh
 $ cd pixelstudio
 ```
+
+### Update code
+The git pull command is used to fetch and download content from a remote repository and immediately update the local repository to match that content.
+It is important to use pull command to sync your code with the current code in Main branch.
+```sh
+$ git pull
+```
+
+
+### Making Changes
 Next, create a new branch.
 Note: You should name it something concise but relevant to what you're going to work on. Here I've used the name YOUR-BRANCH-NAME to describe what my branch will contain.
 ```sh
