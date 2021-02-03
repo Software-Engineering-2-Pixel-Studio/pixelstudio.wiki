@@ -1,1 +1,1 @@
-_Pixel Studio - League of Towers Wiki_
+Pixel Studio - _League of Towers_ Wiki
