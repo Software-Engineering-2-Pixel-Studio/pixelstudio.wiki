@@ -1,13 +1,13 @@
 ## 1st Group Meeting (Sprint 1)
-- Date and time: **Jan. 30 2021 11am - 1pm** 
-- Length: 2 hours
-- Where: **Discord Pixel Studio Team Server**
-- Participants
-  * **Christian Hintay**
-  * **Nurida Karimbaeva**
-  * **Hoang Huy Pham**
-  * **Juhee Kim**
-- Topics
+- **Date and time** : Jan. 30 2021 11am - 1pm
+- **Length**: 2 hours
+- **Where**: Discord Pixel Studio Team Server
+- **Participants**
+  * Christian Hintay
+  * Nurida Karimbaeva
+  * Hoang Huy Pham
+  * Juhee Kim
+- **Topics**
   * Project Ideas
     * * Item - Web based browser game
     * * Discussed our project name
