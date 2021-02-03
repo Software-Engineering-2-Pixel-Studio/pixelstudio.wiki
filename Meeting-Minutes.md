@@ -9,14 +9,14 @@
   * Juhee Kim
 - **Topics**
   * Project Ideas
-    * * Item - Web based browser game
-    * * Discussed our project name
-    * * Brainstorming for core features and user stories
-    * * Website Layout and design brainstorming
-    * * Discussed about the game story and features
-    * * Tech stack discussion -> Unity for game and Firebase for backend
+    * Item - Web based browser game
+    * Discussed our project name
+    * Brainstorming for core features and user stories
+    * Website Layout and design brainstorming
+    * Discussed about the game story and features
+    * Tech stack discussion -> Unity for game and Firebase for backend
   * Github Setup
-    * * Created project organization and repository on Github
+    * Created project organization and repository on Github
 
 
 ## 2st Meeting with TA (Sprint 1)
