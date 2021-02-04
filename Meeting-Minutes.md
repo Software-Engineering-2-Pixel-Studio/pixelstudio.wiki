@@ -22,17 +22,6 @@
     * Assigned README tasks to group member on which part of the proposal and README will they be working on
 
 
-## Meeting with TA
-- **Date and time** : Feb. 2 2021 11:00am - 11:25am
-- **Length**: 25 minutes
-- **Where**: Webex
-- **Participants**
-  * Christian Hintay
-  * Nurida Karimbaeva
-  * Hoang Huy Pham
-  * Juhee Kim
-- **Topics**
-  * Project requirement specification and Q & A time with TA, Tanbir Ahmed.
 
 
 ## 2nd Group Meeting
@@ -49,15 +38,3 @@
   * Brainstorming for project name, core game features, game story and details of game development
   * All members learned how to create a pull request and peer code review.
 
-
-## Meeting with TA
-- **Date and time**: Feb. 4 2021 12:45pm - 1:00pm
-- **Length**: 15 minutes
-- **Where**: Webex
-- **Participants**
-  * Christian Hintay
-  * Nurida Karimbaeva
-  * Hoang Huy Pham
-  * Juhee Kim
-- **Topics**
-  * Sprint1 evaluation with TA, Tanbir Ahmed.
