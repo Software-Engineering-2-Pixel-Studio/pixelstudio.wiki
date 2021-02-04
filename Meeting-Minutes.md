@@ -34,7 +34,7 @@
 
 ## 2nd Group Meeting (Sprint 1)
 - **Date and time** : Feb. 2 2021 11:30am - 4pm
-- **Length**: 2 hours
+- **Length**: 4 hours and 30 minutes
 - **Where**: Discord Pixel Studio Team Server
 - **Participants**
   * Christian Hintay
@@ -43,7 +43,7 @@
   * Juhee Kim
 - **Topics**
   * A final review of what needs to be done for Sprint 1 and complete the proposal.
-  * Brainstorming for core game features, game story and details of game development
+  * Brainstorming for project name, core game features, game story and details of game development
   * All members learned how to create a pull request and peer code review.
 
 
