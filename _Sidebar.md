@@ -4,4 +4,4 @@
 * * [Contribution Guidelines](https://github.com/Software-Engineering-2-Pixel-Studio/pixelstudio/wiki/Contribution-Guidelines#contributing-to-pixel-studio-github-repo)
 * [Meeting Minutes](https://github.com/Software-Engineering-2-Pixel-Studio/pixelstudio/wiki/Meeting-Minutes)
 * * [Group Meetings](https://github.com/Software-Engineering-2-Pixel-Studio/pixelstudio/wiki/Meeting-Minutes)
-* * [Customer Meetings](https://github.com/Software-Engineering-2-Pixel-Studio/pixelstudio/wiki/Meeting-Minutes)
+* * [Customer Meetings](https://github.com/Software-Engineering-2-Pixel-Studio/pixelstudio/wiki/Customer-Meeting)
