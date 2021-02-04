@@ -16,5 +16,5 @@
 
 
 ## 2nd Customer Meeting
-- **Date and time**: Feb. 4 2021 12:45pm - 1:00pm
+- **Date and time**: Feb. 4 2021 12:45pm - 
 
