@@ -1,4 +1,5 @@
-## 1st Group Meeting (Sprint 1)
+# Sprint 1
+## 1st Group Meeting
 - **Date and time** : Jan. 30 2021 11am - 1pm
 - **Length**: 2 hours
 - **Where**: Discord Pixel Studio Team Server
@@ -21,7 +22,7 @@
     * Assigned README tasks to group member on which part of the proposal and README will they be working on
 
 
-## Meeting with TA (Sprint 1)
+## Meeting with TA
 - **Date and time** : Feb. 2 2021 11:00am - 11:25am
 - **Length**: 25 minutes
 - **Where**: Webex
@@ -34,7 +35,7 @@
   * Project requirement specification and Q & A time with TA, Tanbir Ahmed.
 
 
-## 2nd Group Meeting (Sprint 1)
+## 2nd Group Meeting
 - **Date and time** : Feb. 2 2021 11:30am - 4pm
 - **Length**: 4 hours and 30 minutes
 - **Where**: Discord Pixel Studio Team Server
@@ -49,7 +50,7 @@
   * All members learned how to create a pull request and peer code review.
 
 
-## Meeting with TA (Sprint 1)
+## Meeting with TA
 - **Date and time**: Feb. 4 2021 12:45pm - 1:00pm
 - **Length**: 15 minutes
 - **Where**: Webex
