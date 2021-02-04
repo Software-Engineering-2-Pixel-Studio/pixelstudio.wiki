@@ -17,6 +17,8 @@
     * Tech stack discussion -> Unity for game and Firebase for backend
   * Github Setup
     * Created project organization and repository on Github
+  * Task assignment
+    * Assigned README tasks to group member on which part of the proposal and README will they be working on
 
 
 ## Meeting with TA (Sprint 1)
