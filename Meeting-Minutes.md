@@ -1,3 +1,5 @@
+* [Customer Meetings](https://github.com/Software-Engineering-2-Pixel-Studio/pixelstudio/wiki/Customer-Meeting)
+
 # Sprint 1
 ## 1st Group Meeting
 - **Date and time** : Jan. 30 2021 11am - 1pm
