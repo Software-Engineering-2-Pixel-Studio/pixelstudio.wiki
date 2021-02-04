@@ -1,7 +1,3 @@
-* [Contribution Guidelines](https://github.com/Software-Engineering-2-Pixel-Studio/pixelstudio/wiki/Contribution-Guidelines)
-* [Meeting Minutes](https://github.com/Software-Engineering-2-Pixel-Studio/pixelstudio/wiki/Meeting-Minutes)
-* [Project Proposal](https://github.com/Software-Engineering-2-Pixel-Studio/pixelstudio/wiki/Project-Proposal)
-
 * [Home](https://github.com/Software-Engineering-2-Pixel-Studio/pixelstudio/wiki)
 * [Project Proposal](https://github.com/Software-Engineering-2-Pixel-Studio/pixelstudio/wiki/Project-Proposal)
 * [Guidelines](https://github.com/Software-Engineering-2-Pixel-Studio/pixelstudio/wiki/Contribution-Guidelines)
