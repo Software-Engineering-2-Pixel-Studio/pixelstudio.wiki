@@ -30,14 +30,14 @@ A multiplayer game that provides a playground for everyone to connect and have f
 - Deployment: Firebase
 
 ## 4. User Stories
-**High Priority**
+### **High Priority**
 - As a game user, I want to use co-op mode so that I can support other players during gameplay. (Core feature: Game Co-op Mode - sprint 2)
 - As a game user, I want to create accounts and log in so that I can customize my profile. (Core feature: Web authorization system - sprint 2)
 - As a game user, I want to level up in gameplay so that I can make progress and receive some benefits such as tech points or powers. (Core feature: leveling up system in gameplay - sprint 3)
 - As a game user, I want to choose my play style and strategies based on the situation so that I can use strategies during gameplay (Core feature: Play style and strategy  select option through specialized class system - sprint 4)
 
-**Medium Priority**
+### **Medium Priority**
 - As a game user, I want to chat with other players so that I can communicate with other players in real time. (Core feature: Real-time group chat - sprint 3)
 
-**Low Priority**
+### **Low Priority**
 - As a game user, I want to create a private room so that I can play only with my friends. (Core feature: Creating private room - sprint 4)
