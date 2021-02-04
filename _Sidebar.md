@@ -1,18 +1,11 @@
-* Home
-* Project Proposal
-* Guidelines
-* * Contribution Guidelines
-* * Style Guide
-* Project Roadmap
-* Meeting Minutes
-* * Stand Up Meetings
-* * Customer Meetings
-* Design
-* * Database Design
-* * System Architecture
-* * User Stories/Schemas
-* * Class Diagram
-* Tools
-* * MERN Stack
-* * Testing Framework
-* * Tutorials
+* [Contribution Guidelines](https://github.com/Software-Engineering-2-Pixel-Studio/pixelstudio/wiki/Contribution-Guidelines)
+* [Meeting Minutes](https://github.com/Software-Engineering-2-Pixel-Studio/pixelstudio/wiki/Meeting-Minutes)
+* [Project Proposal](https://github.com/Software-Engineering-2-Pixel-Studio/pixelstudio/wiki/Project-Proposal)
+
+* [Home](https://github.com/Software-Engineering-2-Pixel-Studio/pixelstudio/wiki)
+* [Project Proposal](https://github.com/Software-Engineering-2-Pixel-Studio/pixelstudio/wiki/Project-Proposal)
+* [Guidelines](https://github.com/Software-Engineering-2-Pixel-Studio/pixelstudio/wiki/Contribution-Guidelines)
+* * [Contribution Guidelines](https://github.com/Software-Engineering-2-Pixel-Studio/pixelstudio/wiki/Contribution-Guidelines#contributing-to-pixel-studio-github-repo)
+* [Meeting Minutes](https://github.com/Software-Engineering-2-Pixel-Studio/pixelstudio/wiki/Meeting-Minutes)
+* * [Group Meetings](https://github.com/Software-Engineering-2-Pixel-Studio/pixelstudio/wiki/Meeting-Minutes)
+* * [Customer Meetings](https://github.com/Software-Engineering-2-Pixel-Studio/pixelstudio/wiki/Meeting-Minutes)
