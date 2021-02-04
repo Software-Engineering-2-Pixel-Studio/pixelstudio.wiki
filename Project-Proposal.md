@@ -27,7 +27,6 @@ A multiplayer game that provides a playground for everyone to connect and have f
 - Game development: Unity, WebGL
 - Server-side & Databases: Firebase, Rest API
 - Web front-end framework: Vue.js
-- Deployment: Firebase
 
 ## 4. User Stories
 ### **High Priority**
