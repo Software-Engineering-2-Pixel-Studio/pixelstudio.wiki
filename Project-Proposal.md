@@ -1,15 +1,15 @@
 _Team: Pixel Studio_
 ## 1. Project Summary and vision
-**Summary**
+### **Summary**
 League of Towers is a 2D tower defense game with a top-down view where players need to coordinate their actions through communication to protect the towers and prevent enemy units from entering their lands. The players are suggested to communicate through chat or voice feature so the
 
-**Vision**
+### **Vision**
 This web-based browser game will have a multiplayer feature so friends and family members could gather online and spend time together virtually during the COVID-19 pandemic.
 
-**Objective**
+### **Objective**
 The project objectives are to:
 * Develop a free video game application that is playable and responsive by the end of sprint 3 or 4
-* Provide a fantastic and fun tower defense gameplay and multiplayer experience that is also easily accessible by both casual players and game enthusiasts
+* Provide a fantastic and fun tower defense gameplay and multiplayer experience that is also easily accessible by both casual players and game ### enthusiasts
 * Connect people with a leisure activity that they can enjoy during the pandemic through the use of our built-in chat system and external communication tools like Discord
 * Cultivate user groups’ teamwork capacity and skills through gameplay coordination and communication
 * Deliver a demo and gain feedback from early users
