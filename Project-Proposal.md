@@ -1,4 +1,4 @@
-# Project Proposal                                Team: Pixel Studio
+_Team: Pixel Studio_
 ## 1. Project Summary and vision
 **Summary**
 League of Towers is a 2D tower defense game with a top-down view where players need to coordinate their actions through communication to protect the towers and prevent enemy units from entering their lands. The players are suggested to communicate through chat or voice feature so the
