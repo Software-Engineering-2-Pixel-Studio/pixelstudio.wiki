@@ -16,5 +16,13 @@
 
 
 ## 2nd Customer Meeting
-- **Date and time**: Feb. 4 2021 12:45pm - 
-
+- **Date and time**: Feb. 4 2021 12:55pm - 01:05pm
+- **Length**: 10 minutes
+- **Where**: Webex
+- **Participants**
+  * Christian Hintay
+  * Nurida Karimbaeva
+  * Hoang Huy Pham
+  * Juhee Kim
+- **Topics**
+  * Sprint1 Evaluation and Q & A time with TA, Tanbir Ahmed.
