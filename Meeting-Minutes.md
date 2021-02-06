@@ -1,7 +1,7 @@
 * [Customer Meetings](https://github.com/Software-Engineering-2-Pixel-Studio/pixelstudio/wiki/Customer-Meeting)
-
 # Sprint 1
-## 1st Group Meeting
+## Week 2
+### 1st Group Meeting
 - **Date and time** : Jan. 30 2021 11am - 1pm
 - **Length**: 2 hours
 - **Where**: Discord Pixel Studio Team Server
@@ -22,10 +22,7 @@
     * Created project organization and repository on Github
   * Task assignment
     * Assigned README tasks to group member on which part of the proposal and README will they be working on
-
-
-
-
+## Week 3
 ## 2nd Group Meeting
 - **Date and time** : Feb. 2 2021 11:30am - 4pm
 - **Length**: 4 hours and 30 minutes
@@ -40,3 +37,18 @@
   * Brainstorming for project name, core game features, game story and details of game development
   * All members learned how to create a pull request and peer code review.
 
+### 3rd Group Meeting
+- **Date and time** : Feb. 6 2021 11:00am - 1pm
+- **Length**: 2 hours
+- **Where**: Discord Pixel Studio Team Server
+- **Participants**
+  * Christian Hintay
+  * Nurida Karimbaeva
+  * Hoang Huy Pham
+  * Juhee Kim
+- **Topics**
+  * Preparation for presentation 
+    * Created and review presentation 
+  * Member Role discussion
+
+## Week 4
