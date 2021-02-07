@@ -47,6 +47,8 @@
   * Hoang Huy Pham
   * Juhee Kim
 - **Topics**
+  * Game story & theme discussion - Game dev team
+  * Website Figma prototyping - Web dev team
   * Preparation for presentation 
     * Created and review presentation slides
   * Member Role discussion
