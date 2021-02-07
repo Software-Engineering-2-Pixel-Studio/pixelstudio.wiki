@@ -57,3 +57,16 @@
     * Game devs: Huy, Nurida, Christian
 
 ## Week 4
+### 4rd Group Meeting
+- **Date and time** : Feb. 17 2021 7pm - 8pm
+- **Length**: 1 hours
+- **Where**: Discord Pixel Studio Team Server
+- **Participants**
+  * Christian Hintay
+  * Nurida Karimbaeva
+  * Hoang Huy Pham
+  * Juhee Kim
+- **Topics**
+  * Preparation for presentation 
+    * Finalizing slides
+    * Presentation rehearsal
