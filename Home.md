@@ -1,5 +1,5 @@
 <div align="center">
-        <img height="200px" src="./docs/logo.jpeg" alt="League of Towers logo" />
+        <img height="200px" src="https://github.com/Software-Engineering-2-Pixel-Studio/pixelstudio/blob/main/docs/logo.jpeg" alt="League of Towers logo" />
 </div>
 
 ## Welcome to League of Towers wiki!
