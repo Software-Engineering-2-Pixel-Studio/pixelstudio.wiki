@@ -48,7 +48,7 @@
   * Juhee Kim
 - **Topics**
   * Preparation for presentation 
-    * Created and review presentation 
+    * Created and review presentation slides
   * Member Role discussion
     * Project leader will be changed per sprint
     * Web dev, Sprint 1 leader: Juhee
