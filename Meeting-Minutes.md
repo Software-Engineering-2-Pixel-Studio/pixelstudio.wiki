@@ -55,11 +55,9 @@
     * Project leader will be changed per sprint
     * Web dev, Sprint 1 leader: Juhee
     * Game devs: Huy, Nurida, Christian
-
-## Week 4
 ### 4rd Group Meeting
-- **Date and time** : Feb. 17 2021 7pm - 8pm
-- **Length**: 1 hours
+- **Date and time** : Feb. 7 2021 3pm - 6pm
+- **Length**: 3 hours
 - **Where**: Discord Pixel Studio Team Server
 - **Participants**
   * Christian Hintay
@@ -70,3 +68,5 @@
   * Preparation for presentation 
     * Finalizing slides
     * Presentation rehearsal
+
+## Week 4
