@@ -1,3 +1,7 @@
+<div align="center">
+        <img height="200px" src="./docs/logo.jpeg" alt="League of Towers logo" />
+</div>
+
 ## Welcome to League of Towers wiki!
 
 Documents regarding Proposal, Guidelines, Meeting Minutes and Tools can be found in this Wiki. <br>
