@@ -38,8 +38,8 @@
   * All members learned how to create a pull request and peer code review.
 
 ### 3rd Group Meeting
-- **Date and time** : Feb. 6 2021 11:00am - 1pm
-- **Length**: 2 hours
+- **Date and time** : Feb. 6 2021 11:00am - 7pm
+- **Length**: 8 hours
 - **Where**: Discord Pixel Studio Team Server
 - **Participants**
   * Christian Hintay
@@ -50,5 +50,8 @@
   * Preparation for presentation 
     * Created and review presentation 
   * Member Role discussion
+    * Project leader will be changed per sprint
+    * Web dev, Sprint 1 leader: Juhee
+    * Game devs: Huy, Nurida, Christian
 
 ## Week 4
