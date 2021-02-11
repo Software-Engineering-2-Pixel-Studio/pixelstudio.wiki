@@ -56,7 +56,7 @@
     * Web dev, Sprint 1 leader: Juhee
     * Game devs: Huy, Nurida, Christian
 
-### 4rd Group Meeting
+### 4th Group Meeting
 - **Date and time** : Feb. 7 2021 3pm - 6pm
 - **Length**: 3 hours
 - **Where**: Discord Pixel Studio Team Server
@@ -69,5 +69,19 @@
   * Preparation for presentation 
     * Finalizing slides
     * Presentation rehearsal
+
+### 5th Group Meeting
+- **Date and time** : Feb. 10 2021 7pm - 9pm
+- **Length**: 2 hours
+- **Where**: Discord Pixel Studio Team Server
+- **Participants**
+  * Christian Hintay
+  * Nurida Karimbaeva
+  * Hoang Huy Pham
+  * Juhee Kim
+- **Topics**
+  * Final preparation for presentation 
+    * Polishing and finalizing presentation slides
+    * Final timed presentation rehearsal
 
 ## Week 4
