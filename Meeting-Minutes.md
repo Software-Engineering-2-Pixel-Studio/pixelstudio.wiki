@@ -23,7 +23,7 @@
   * Task assignment
     * Assigned README tasks to group member on which part of the proposal and README will they be working on
 ## Week 3
-## 2nd Group Meeting
+### 2nd Group Meeting
 - **Date and time** : Feb. 2 2021 11:30am - 4pm
 - **Length**: 4 hours and 30 minutes
 - **Where**: Discord Pixel Studio Team Server
