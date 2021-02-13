@@ -70,6 +70,8 @@
     * Finalizing slides
     * Presentation rehearsal
 
+## Week 4
+
 ### 5th Group Meeting
 - **Date and time** : Feb. 10 2021 7pm - 9pm
 - **Length**: 2 hours
@@ -84,4 +86,4 @@
     * Polishing and finalizing presentation slides
     * Final timed presentation rehearsal
 
-## Week 4
+
