@@ -107,7 +107,7 @@
 ## Week 6
 
 ### 7th Group Meeting
-- **Date and time** : Feb. 4 2021 3pm - 5pm
+- **Date and time** : Feb. 24 2021 3pm - 5pm
 - **Length**: 2 hours
 - **Where**: Discord Pixel Studio Team Server
 - **Participants**
