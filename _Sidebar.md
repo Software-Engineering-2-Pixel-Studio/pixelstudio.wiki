@@ -13,3 +13,4 @@
   * [System Architecture](https://github.com/Software-Engineering-2-Pixel-Studio/pixelstudio/wiki/design#architecture)
   * [Class Diagram](https://github.com/Software-Engineering-2-Pixel-Studio/pixelstudio/wiki/design#class)
   * [Sequence Diagram](https://github.com/Software-Engineering-2-Pixel-Studio/pixelstudio/wiki/design#sequence)
+* [Technologies](https://github.com/Software-Engineering-2-Pixel-Studio/pixelstudio/wiki/Technologies)
