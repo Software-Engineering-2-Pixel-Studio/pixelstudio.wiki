@@ -15,5 +15,5 @@
   * [Sequence Diagram](https://github.com/Software-Engineering-2-Pixel-Studio/pixelstudio/wiki/design#sequence)
 * [Technologies](https://github.com/Software-Engineering-2-Pixel-Studio/pixelstudio/wiki/Technologies)
 * [Testing](https://github.com/Software-Engineering-2-Pixel-Studio/pixelstudio/wiki/Testing)
-  * [CI (Travis-CI)](https://github.com/Software-Engineering-2-Pixel-Studio/pixelstudio/wiki/Testing#CI)
+  * [CI (Travis-CI)](https://github.com/Software-Engineering-2-Pixel-Studio/pixelstudio/wiki/Testing#travis-ci)
   * [Testing plan](https://github.com/Software-Engineering-2-Pixel-Studio/pixelstudio/wiki/Teating#testing-plan)
