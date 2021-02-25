@@ -16,3 +16,8 @@
 <div align="center">
         <img width="100%" src="https://github.com/Software-Engineering-2-Pixel-Studio/pixelstudio/blob/main/docs/Upgrade Tower Diagram.png" alt="System Architecture" />
 </div>
+
+- As a game user, I want to use co-op mode so that I can support other players during gameplay
+<div align="center">
+        <img width="100%" src="https://github.com/Software-Engineering-2-Pixel-Studio/pixelstudio/blob/main/docs/Coop SeqDiagram.png" alt="System Architecture" />
+</div>
