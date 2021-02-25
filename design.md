@@ -11,6 +11,7 @@
 <div align="center">
         <img width="100%" src="https://github.com/Software-Engineering-2-Pixel-Studio/pixelstudio/blob/main/docs/PlayStyle Sequence Diagram.png" alt="System Architecture" />
 </div>
+
 - As a game user, I want to level up or upgrade my towers so it's easier for me to defend the base
 <div align="center">
         <img width="100%" src="https://github.com/Software-Engineering-2-Pixel-Studio/pixelstudio/blob/main/docs/Upgrade Tower Diagram.png" alt="System Architecture" />
