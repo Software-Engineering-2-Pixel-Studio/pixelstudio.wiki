@@ -86,4 +86,37 @@
     * Polishing and finalizing presentation slides
     * Final timed presentation rehearsal
 
+## Week 5
+
+### 6th Group Meeting
+- **Date and time** : Feb. 19 2021 7pm - 8pm
+- **Length**: 1 hours
+- **Where**: Discord Pixel Studio Team Server
+- **Participants**
+  * Christian Hintay
+  * Nurida Karimbaeva
+  * Hoang Huy Pham
+  * Juhee Kim
+- **Topics**
+  * Planning Sprint 2 schedule
+    * Distributed taskes
+    * Created detailed schedule
+
+
+
+## Week 6
+
+### 7th Group Meeting
+- **Date and time** : Feb. 4 2021 3pm - 5pm
+- **Length**: 2 hours
+- **Where**: Discord Pixel Studio Team Server
+- **Participants**
+  * Christian Hintay
+  * Nurida Karimbaeva
+  * Hoang Huy Pham
+  * Juhee Kim
+- **Topics**
+  * Sprint 2 finalization
+    * Created the diagrams
+    * Implemented features
 
