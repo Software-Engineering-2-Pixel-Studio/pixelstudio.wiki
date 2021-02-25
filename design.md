@@ -1,12 +1,12 @@
-### System Architecture Diagram
+## System Architecture Diagram
 <div align="center">
         <img width="100%" src="https://github.com/Software-Engineering-2-Pixel-Studio/pixelstudio/blob/main/docs/architecture.png" alt="System Architecture" />
 </div>
 
-### Class Diagram
+## Class Diagram
 ![](https://github.com/Software-Engineering-2-Pixel-Studio/pixelstudio/blob/develop/LeagueOfTowers/ClassDiagram1.png)
 
-### Sequence Diagram
+## Sequence Diagram
 - As a game user, I want to choose my play style and strategies based on the situation so that I can use strategies during gameplay
 <div align="center">
         <img width="100%" src="https://github.com/Software-Engineering-2-Pixel-Studio/pixelstudio/blob/main/docs/Playstyle Sequence Diagram.png" alt="System Architecture" />
