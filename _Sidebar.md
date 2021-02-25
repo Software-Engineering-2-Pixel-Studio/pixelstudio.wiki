@@ -16,4 +16,4 @@
 * [Technologies](https://github.com/Software-Engineering-2-Pixel-Studio/pixelstudio/wiki/Technologies)
 * [Testing](https://github.com/Software-Engineering-2-Pixel-Studio/pixelstudio/wiki/Testing)
   * [CI (Travis-CI)](https://github.com/Software-Engineering-2-Pixel-Studio/pixelstudio/wiki/Testing#travis-ci)
-  * [Testing plan](https://github.com/Software-Engineering-2-Pixel-Studio/pixelstudio/wiki/Teating#testing-plan)
+  * [Testing plan](https://github.com/Software-Engineering-2-Pixel-Studio/pixelstudio/wiki/Testing#testing-plan)
