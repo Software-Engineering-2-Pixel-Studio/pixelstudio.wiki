@@ -1,0 +1,1 @@
+[Travis-CI](https://travis-ci.com/github/Software-Engineering-2-Pixel-Studio/pixelstudio)
