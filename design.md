@@ -21,3 +21,8 @@
 <div align="center">
         <img width="100%" src="https://github.com/Software-Engineering-2-Pixel-Studio/pixelstudio/blob/main/docs/Coop SeqDiagram.png" alt="System Architecture" />
 </div>
+
+- As a game user, I want to create accounts and log in so that I can customize my profile
+<div align="center">
+        <img width="100%" src="https://github.com/Software-Engineering-2-Pixel-Studio/pixelstudio/blob/main/docs/SeqDiagram_Login.png" alt="System Architecture" />
+</div>
