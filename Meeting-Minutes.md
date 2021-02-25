@@ -125,10 +125,10 @@
 - **Topics**
   * A final review of what needs to be done for Sprint 2.
   * Task assignment
-   * Assigned game development tasks to group member on which part of the development they will be working on
+    * Assigned game development tasks to group member on which part of the development they will be working on
   * Resource Preparation
-   * Found and shared the resources for learning how to use/work with the platforms.
-   * Found the assets for the development(map tiles, in-game items, etc.)
+    * Found and shared the resources for learning how to use/work with the platforms.
+    * Found the assets for the development(map tiles, in-game items, etc.)
 
 
 
