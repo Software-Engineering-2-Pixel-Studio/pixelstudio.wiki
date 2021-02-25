@@ -9,7 +9,7 @@
 ### Sequence Diagram
 - As a game user, I want to choose my play style and strategies based on the situation so that I can use strategies during gameplay
 <div align="center">
-        <img width="100%" src="https://github.com/Software-Engineering-2-Pixel-Studio/pixelstudio/blob/main/docs/PlayStyle Sequence Diagram.png" alt="System Architecture" />
+        <img width="100%" src="https://github.com/Software-Engineering-2-Pixel-Studio/pixelstudio/blob/main/docs/Playstyle Sequence Diagram.png" alt="System Architecture" />
 </div>
 
 - As a game user, I want to level up or upgrade my towers so it's easier for me to defend the base
