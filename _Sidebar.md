@@ -9,3 +9,7 @@
 * [Meeting Minutes](https://github.com/Software-Engineering-2-Pixel-Studio/pixelstudio/wiki/Meeting-Minutes)
   * [Group Meetings](https://github.com/Software-Engineering-2-Pixel-Studio/pixelstudio/wiki/Meeting-Minutes)
   * [Customer Meetings](https://github.com/Software-Engineering-2-Pixel-Studio/pixelstudio/wiki/Customer-Meeting)
+* [Design](https://github.com/Software-Engineering-2-Pixel-Studio/pixelstudio/wiki/design)
+  * [System Architecture](https://github.com/Software-Engineering-2-Pixel-Studio/pixelstudio/wiki/design#architecture)
+  * [Class Diagram](https://github.com/Software-Engineering-2-Pixel-Studio/pixelstudio/wiki/design#class)
+  * [Sequence Diagram](https://github.com/Software-Engineering-2-Pixel-Studio/pixelstudio/wiki/design#sequence)
