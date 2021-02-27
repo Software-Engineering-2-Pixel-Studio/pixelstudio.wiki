@@ -162,4 +162,16 @@
   * Preparation for meeting with TA 
     * Finalizing the documents and files on GitHub
   * Merge all of the branches into the main branch
-  * Test-run everything
+  * Setting up Travis-CI for GitHub repo
+
+### 5th Group Meeting
+- **Date and time** : Feb. 26 2021 3pm - 5:30pm
+- **Length**: 2 hours and 30 minutes
+- **Where**: Discord Pixel Studio Team Server
+- **Participants**
+  * Christian Hintay
+  * Nurida Karimbaeva
+  * Hoang Huy Pham
+- **Topics**
+    * Discuss Test Plan for the game
+    * Add Test Plan doc to repo and show in wiki page
