@@ -108,7 +108,7 @@
  * Brainstormed the ideas for the architecture
  * Member Role discussion
     * Project leader will be changed per sprint
-    * Sprint 2 leader: Nurida
+    * Sprint 2 leader: Huy
     * Web dev: Juhee
     * Game devs: Huy, Nurida, Christian
 
