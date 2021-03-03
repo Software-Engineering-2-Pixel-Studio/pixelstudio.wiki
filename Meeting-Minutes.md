@@ -175,3 +175,29 @@
 - **Topics**
     * Discuss Test Plan for the game
     * Add Test Plan doc to repo and show in wiki page
+
+
+
+# Sprint 3
+
+## Week 6
+### 1st Group Meeting
+- **Date and time** : Mar. 02 2021 7pm - 9pm
+- **Length**: 2 hours
+- **Where**: Discord Pixel Studio Team Server
+- **Participants**
+  * Christian Hintay
+  * Nurida Karimbaeva
+  * Hoang Huy Pham
+- **Topics**
+  * Review the changes made to the project
+    * Reviewed refactoring
+    * Reviewed the request 
+      * Resolved all of the problems
+    * One core feature is removed -> As a game user, I want to create accounts and log in so that I can customize my profile.
+  * Member Role discussion
+    * One member left the team
+  * Distributed the workload among the team members until the end of the week
+  * Scheduled next meeting
+
+
