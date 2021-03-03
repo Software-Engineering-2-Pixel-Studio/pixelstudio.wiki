@@ -90,7 +90,7 @@
 
 # Sprint 2
 
-## Week 5
+## Reading Week
 ### 1st Group Meeting
 - **Date and time** : Feb. 15 2021 2pm - 4pm
 - **Length**: 2 hours
@@ -132,7 +132,7 @@
 
 
 
-## Week 6
+## Week 5
 ### 3rd Group Meeting
 - **Date and time** : Feb. 24 2021 2pm - 8:30pm
 - **Length**: 6 hours and 30 minutes
