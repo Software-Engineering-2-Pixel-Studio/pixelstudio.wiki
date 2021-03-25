@@ -216,7 +216,7 @@
 ### 3rd Group Meeting
 - **Date and time** : Mar. 13 2021 3pm - 4:00pm
 - **Length**: 1 hour
-- **Where**: Discord Pixel Studio Team Server
+- **Where**: Discord Pixel Studio Team Server and Zoom Meeting
 - **Participants**
   * Christian Hintay
   * Nurida Karimbaeva
