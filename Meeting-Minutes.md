@@ -201,7 +201,7 @@
   * Distributed the workload among the team members until the end of the week
   * Scheduled next meeting
 ### 2nd Group Meeting
-- **Date and time** : Mar. 06 2021 3pm - 1:15pm
+- **Date and time** : Mar. 06 2021 3pm - 3:15pm
 - **Length**: 15 minutes
 - **Where**: Discord Pixel Studio Team Server
 - **Participants**
@@ -211,5 +211,31 @@
 - **Topics**
   * Quick meeting update on how tasks are working along
   * Scheduled next meeting
-
+### 3rd Group Meeting
+- **Date and time** : Mar. 13 2021 3pm - 4:00pm
+- **Length**: 1 hour
+- **Where**: Discord Pixel Studio Team Server
+- **Participants**
+  * Christian Hintay
+  * Nurida Karimbaeva
+  * Hoang Huy Pham
+- **Topics**
+  * Quick meeting update on how tasks are working along
+  * Created new tasks/features as part of the tower defense game such as enemy spawn, enemy movement, tower, tower projectiles, etc.
+  * Discussing what will potentially be included for the technique seminar
+  * Scheduled next meeting
+### 4th Group Meeting
+- **Date and time** : Mar. 15 2021 5pm - 11:00pm
+- **Length**: 6 hours
+- **Where**: Discord Pixel Studio Team Server
+- **Participants**
+  * Christian Hintay
+  * Nurida Karimbaeva
+  * Hoang Huy Pham
+- **Topics**
+  * Discussing all the project details, technologies and problems to be presented for Technique Seminar presentation
+  * Created and organize all of the slides needed for the presentation
+    * Technologies, problems and how we solved them were the decided topics to include for the presentation
+  * Created the presentation script to better direct the flow of the presentation
+  * Presentation rehearsal to make sure the presentation doesn't go over 8 minutes
 
