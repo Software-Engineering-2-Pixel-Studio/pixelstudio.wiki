@@ -26,3 +26,17 @@
   * Juhee Kim
 - **Topics**
   * Sprint1 Evaluation and Q & A time with TA, Tanbir Ahmed.
+
+
+
+## 3rd Customer Meeting
+- **Date and time**: Feb. 26 2021 2:45pm - 3:00pm
+- **Length**: 15 minutes
+- **Where**: Webex
+- **Participants**
+  * Christian Hintay
+  * Nurida Karimbaeva
+  * Hoang Huy Pham
+  * Juhee Kim
+- **Topics**
+  * Sprint2 Evaluation and Q & A time with TA, Tanbir Ahmed.
