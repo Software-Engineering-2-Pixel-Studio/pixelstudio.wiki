@@ -14,4 +14,3 @@ All team members are encouraged to post valuable resources or documentation here
 | Christian Hintay | [hintaycl](https://github.com/hintaycl) | Game Developer | hintaycl@myumanitoba.ca
 | Nurida Karimbaeva | [nuridak](https://github.com/nuridak)| Game Developer | karimban@myumanitoba.ca
 | Hoang Huy Pham | [Phamhhuy](https://github.com/Phamhhuy)| Game Developer | phamhh@myumanitoba.ca
-| Juhee Kim | [juliek1217](https://github.com/juliek1217)| Web Developer | kimj4@myumanitoba.ca
