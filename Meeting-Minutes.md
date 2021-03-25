@@ -211,6 +211,8 @@
 - **Topics**
   * Quick meeting update on how tasks are working along
   * Scheduled next meeting
+
+## Week 7
 ### 3rd Group Meeting
 - **Date and time** : Mar. 13 2021 3pm - 4:00pm
 - **Length**: 1 hour
@@ -224,6 +226,7 @@
   * Created new tasks/features as part of the tower defense game such as enemy spawn, enemy movement, tower, tower projectiles, etc.
   * Discussing what will potentially be included for the technique seminar
   * Scheduled next meeting
+
 ### 4th Group Meeting
 - **Date and time** : Mar. 15 2021 5pm - 11:00pm
 - **Length**: 6 hours
@@ -239,3 +242,30 @@
   * Created the presentation script to better direct the flow of the presentation
   * Presentation rehearsal to make sure the presentation doesn't go over 8 minutes
 
+## Week 8
+
+### 5th Group Meeting
+- **Date and time** : March. 21 2021 2pm - 8:30pm
+- **Length**: 6 hours and 30 minutes
+- **Where**: Discord Pixel Studio Team Server and Zoom Meeting
+- **Participants**
+  * Christian Hintay
+  * Nurida Karimbaeva
+  * Hoang Huy Pham
+- **Topics**
+  * Similar as sprint 2 where discussion was held for all the work done to Sprint 3 
+  * Organize all of the Tasks, User Stories, and documentations
+  * Preparation for the mass branch merging 
+
+### 6th Group Meeting
+- **Date and time** : March. 23 2021 5pm - 8:30pm
+- **Length**: 3 hours
+- **Where**: Discord Pixel Studio Team Server
+- **Participants**
+  * Christian Hintay
+  * Nurida Karimbaeva
+  * Hoang Huy Pham
+- **Topics**
+  * Preparation for meeting with TA 
+    * Finalizing some of the tasks, bugs, documents and files on GitHub
+  * Merge all of the branches into the main branch
