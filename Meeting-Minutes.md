@@ -195,9 +195,21 @@
     * Reviewed the request 
       * Resolved all of the problems
     * One core feature is removed -> As a game user, I want to create accounts and log in so that I can customize my profile.
+      * Removed all web development related technologies and planned implementation
   * Member Role discussion
     * One member left the team
   * Distributed the workload among the team members until the end of the week
+  * Scheduled next meeting
+### 2nd Group Meeting
+- **Date and time** : Mar. 06 2021 3pm - 1:15pm
+- **Length**: 15 minutes
+- **Where**: Discord Pixel Studio Team Server
+- **Participants**
+  * Christian Hintay
+  * Nurida Karimbaeva
+  * Hoang Huy Pham
+- **Topics**
+  * Quick meeting update on how tasks are working along
   * Scheduled next meeting
 
 
