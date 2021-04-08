@@ -6,6 +6,7 @@
   * [User Stories](https://github.com/Software-Engineering-2-Pixel-Studio/pixelstudio/wiki/Project-Proposal#4-user-stories)
 * [Guidelines](https://github.com/Software-Engineering-2-Pixel-Studio/pixelstudio/wiki/Contribution-Guidelines)
   * [Contribution Guidelines](https://github.com/Software-Engineering-2-Pixel-Studio/pixelstudio/wiki/Contribution-Guidelines#contributing-to-pixel-studio-github-repo)
+  * [Programming Standards Coding Style and Best Practices](https://github.com/Software-Engineering-2-Pixel-Studio/pixelstudio/wiki/Programming-Standards-Coding-Style-and-Best-Practices)
 * [Meeting Minutes](https://github.com/Software-Engineering-2-Pixel-Studio/pixelstudio/wiki/Meeting-Minutes)
   * [Group Meetings](https://github.com/Software-Engineering-2-Pixel-Studio/pixelstudio/wiki/Meeting-Minutes)
   * [Customer Meetings](https://github.com/Software-Engineering-2-Pixel-Studio/pixelstudio/wiki/Customer-Meeting)
