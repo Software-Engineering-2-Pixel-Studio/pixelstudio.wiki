@@ -200,6 +200,7 @@
     * One member left the team
   * Distributed the workload among the team members until the end of the week
   * Scheduled next meeting
+
 ### 2nd Group Meeting
 - **Date and time** : Mar. 06 2021 3pm - 3:15pm
 - **Length**: 15 minutes
@@ -269,3 +270,100 @@
   * Preparation for meeting with TA 
     * Finalizing some of the tasks, bugs, documents and files on GitHub
   * Merge all of the branches into the main branch
+
+# Sprint 4
+
+## Week 9
+### 1st Group Meeting
+- **Date and time** : Mar. 27 2021 3pm - 6pm
+- **Length**: 3 hours
+- **Where**: Discord Pixel Studio Team Server
+- **Participants**
+  * Christian Hintay
+  * Nurida Karimbaeva
+  * Hoang Huy Pham
+- **Topics**
+  * Reviewed the tasks, features and core features needed to be implemented for this sprint
+    * As well as what we tried and should try to make CI work with our project
+  * Distributed the workload among the team members
+    * Christian - major feature of leveling up and tower upgrades as well as tower debuffs to monsters
+    * Huy - incorporate multiplayer functionalities to the features Christian implemented
+    * Nurida - Make Travis CI work or find a way make CI work with the project. Also implement some unit tests
+  * Scheduled next meeting
+
+### 2nd Group Meeting
+- **Date and time** : Mar. 30 2021 3pm - 5pm
+- **Length**: 2 hours
+- **Where**: Discord Pixel Studio Team Server
+- **Participants**
+  * Christian Hintay
+  * Nurida Karimbaeva
+  * Hoang Huy Pham
+- **Topics**
+  * Meeting update on how tasks are working along
+    * Discussed how to test tower debuffs, what to tests about it and can be improved about it
+    * Find a bug related to game restart and discussed how we might able to fix it
+       * Decided to work on it at later dates as missing major features implementation is more important
+    * Decided to add a Grey Tower button functionality that grays out and disables the buttons if the money is insufficient
+  * Scheduled next meeting
+
+### 3rd Group Meeting
+- **Date and time** : April. 1 2021 3pm - 5pm
+- **Length**: 2 hours
+- **Where**: Discord Pixel Studio Team Server and Zoom Meeting
+- **Participants**
+  * Christian Hintay
+  * Nurida Karimbaeva
+  * Hoang Huy Pham
+- **Topics**
+  * Quick meeting update on how tasks are working along
+  * Created new feature where a tooltip panel will show the tower stats
+     * Discussed on how we would want to implement it.
+         * Decided to show the tower stats when hovering on the upgrade button to make it easier to implement for multiplayer and also make it non-intrusive to the user
+  * Scheduled next meeting
+
+## Week 10
+### 4th Group Meeting
+- **Date and time** : April. 4 2021 5pm - 8pm
+- **Length**: 3 hours
+- **Where**: Discord Pixel Studio Team Server
+- **Participants**
+  * Christian Hintay
+  * Nurida Karimbaeva
+  * Hoang Huy Pham
+- **Topics**
+  * Quick meeting update on how tasks are working along
+  * Found a bug with the tower debuff/projectiles implementation when applying it to multiplayer
+    * Discussed how it works in single player function to help transition it to multiplayer
+  * Quick discussion/confirmation on how we would implement the leveling up system or tech points sytem
+    * Decided to get exp from monsters which increases a player's level. With each level, a player gets a tech point which they can use to upgrade the tower's projectile speed and attack cooldown
+
+### 5th Group Meeting
+- **Date and time** : April. 6 2021 6pm-9pm
+- **Length**: 3 hours
+- **Where**: Discord Pixel Studio Team Server and Zoom Meeting
+- **Participants**
+  * Christian Hintay
+  * Nurida Karimbaeva
+  * Hoang Huy Pham
+- **Topics**
+  * Meeting update on how testing tasks and specialized class feature are working along
+  * Decided to add an enemy HP display to give player/user feedback and make it easier to debug tower damages
+  * Discussed Programming standards and coding style conventions which will be added to Wiki
+  * Scheduled the next meeting for tomorrow
+
+### 6th Group Meeting
+- **Date and time** : April. 7 2021 5pm - 11:30pm
+- **Length**: 6 hours and 30 minutes
+- **Where**: Discord Pixel Studio Team Server
+- **Participants**
+  * Christian Hintay
+  * Nurida Karimbaeva
+  * Hoang Huy Pham
+- **Topics**
+  * Meeting update on how remaining tasks, features and tests are working along
+    * Similar as sprint 3 where discussion was held for all the work done to Sprint 4
+  * Preparation for meeting with TA 
+    * Finalizing core features, bugs, documents and files on GitHub
+  * Organize all of the Tasks, User Stories, and documentations
+  * Preparation of merging of develop into main branch
