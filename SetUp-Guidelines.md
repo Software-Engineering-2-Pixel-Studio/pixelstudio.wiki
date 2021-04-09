@@ -1,0 +1,1 @@
+Guidelines on how to run the application locally on your machine
