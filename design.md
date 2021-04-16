@@ -4,7 +4,7 @@
 </div>
 
 ## Class Diagram
-![](https://github.com/Software-Engineering-2-Pixel-Studio/pixelstudio/blob/develop/LeagueOfTowers/ClassDiagram4.png)
+![](https://github.com/Software-Engineering-2-Pixel-Studio/pixelstudio/blob/main/LeagueOfTowers/GameClassDiagram.png)
 
 ## Sequence Diagram
 - As a game user, I want to choose my play style and strategies based on the situation so that I can use strategies during gameplay
